@@ -1,5 +1,6 @@
 # Act7
-<img width="475" height="773" alt="image" src="https://github.com/user-attachments/assets/f72e4ba4-f75e-4356-8209-088af0d20250" />
+<img width="1424" height="706" alt="image" src="https://github.com/user-attachments/assets/9e73fa74-71d8-4bde-b7a2-5978d9a69591" />
+
 
 A new Flutter project.
 
